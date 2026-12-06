@@ -1,0 +1,20 @@
+{
+  "name": "ranx",
+  "package": "ranx",
+  "version": "1.0.0",
+  "title": "مكتبة ranx — مكتبة ranx للغة APL للغة APL",
+  "description": "مكتبة ranx للغة APL. كلمات عربية للغة APL تلف حزمة ranx.",
+  "entry": "ranx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ranx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ranx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ranx"
+}
