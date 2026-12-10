@@ -3,7 +3,7 @@
  "package": "ranx",
  "version": "1.0.0",
  "title": "مكتبة ranx للغة APL",
- "description": "مكتبة ranx للغة APL. كلمات عربية للغة APL تلف حزمة ranx.",
+ "description": "تقييم نتائج الترتيب ودمجها بأسماء عربية: المقاييس والتقارير.",
  "entry": "ranx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
